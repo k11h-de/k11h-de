@@ -4,7 +4,7 @@ Security engineer and bug bounty hunter based in Berlin. I look for vulnerabilit
 
 ### k11h SecOps Services
 
-Freelance security consulting, open for projects from **January 2027**:
+Freelance security consulting, open for projects from:
 
 - **Web application security testing** · manual testing based on OWASP Top 10 and ASVS, report with CVSS ratings and concrete fixes
 - **Workshops** · web app security for development and ops teams, built on real bug bounty findings
