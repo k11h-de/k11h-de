@@ -4,7 +4,7 @@ Security engineer and bug bounty hunter based in Berlin. I look for vulnerabilit
 
 ### k11h SecOps Services
 
-Freelance security consulting, open for projects from:
+Freelance security consulting, open for projects from **January 2027**:
 
 - **Web application security testing** · manual testing based on OWASP Top 10 and ASVS, report with CVSS ratings and concrete fixes
 - **Workshops** · web app security for development and ops teams, built on real bug bounty findings
@@ -14,6 +14,7 @@ Freelance security consulting, open for projects from:
 
 ### Track record
 
+- Reported [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9), a critical authentication bypass in OpenCloud (CVSS 9.1)
 - Vulnerabilities acknowledged by [IBM](https://www.ibm.com/support/pages/node/6610583), [Bayer](https://www.bayer.com/en/about-us/explore-bayer/corporate-compliance/cybersecurity-hall-of-fame), [init AG](https://www.init.de/security/thanks/) and others
 - Researcher on [HackerOne](https://hackerone.com/k11h) and [Intigriti](https://app.intigriti.com/profile/karsten_berlin)
 - Workshop [Web App Security & Bug Bounty Lessons Learned](https://k11h.de/blog/slac-2026.html), SLAC 2026
