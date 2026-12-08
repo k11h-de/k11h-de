@@ -14,7 +14,7 @@ Freelance security consulting, open for projects from **January 2027**:
 
 ### Track record
 
-- Reported [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9), a critical authentication bypass in OpenCloud (CVSS 9.1)
+- Reported two security advisories in OpenCloud: [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9) (critical authentication bypass, CVSS 9.1) and [GHSA-wrv2-rmfx-j2jv](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wrv2-rmfx-j2jv) (user attribute disclosure in the Graph API, moderate)
 - Vulnerabilities acknowledged by [IBM](https://www.ibm.com/support/pages/node/6610583), [Bayer](https://www.bayer.com/en/about-us/explore-bayer/corporate-compliance/cybersecurity-hall-of-fame), [init AG](https://www.init.de/security/thanks/) and others
 - Researcher on [HackerOne](https://hackerone.com/k11h) and [Intigriti](https://app.intigriti.com/profile/karsten_berlin)
 - Workshop [Web App Security & Bug Bounty Lessons Learned](https://k11h.de/blog/slac-2026.html), SLAC 2026
